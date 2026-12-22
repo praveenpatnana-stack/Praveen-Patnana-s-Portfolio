@@ -204,7 +204,7 @@ export const personalIdentity: PersonalIdentity = {
   profileImage: '/uploads/images/profile.jpg',
   profileImageAlt: 'Portrait photo of Praveen Patnana',
   resumeUrl: '/uploads/Praveen Patnana Resume.pdf',
-  resumeDownloadName: 'PraveenPatnana.pdf',
+  resumeDownloadName: 'PraveenPatnana .pdf',
 };
 
 export const heroContent: HeroContent = {
