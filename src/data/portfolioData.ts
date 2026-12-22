@@ -203,8 +203,8 @@ export const personalIdentity: PersonalIdentity = {
     'Currently expanding my knowledge in web development, AI-assisted development and database technologies.',
   profileImage: '/uploads/images/profile.jpg',
   profileImageAlt: 'Portrait photo of Praveen Patnana',
-  resumeUrl: '/uploads/resume/Praveen_Patnana_Resume.pdf',
-  resumeDownloadName: 'Praveen_Patnana_Resume.pdf',
+  resumeUrl: '/uploads/Praveen Patnana Resume.pdf',
+  resumeDownloadName: 'PraveenPatnana.pdf',
 };
 
 export const heroContent: HeroContent = {
